@@ -13,4 +13,4 @@ rate = float(percent.rstrip("%")) / 100
 # TODO 3: print "Leave ₹85.00" with exactly two decimal places
 tip= rupees*rate
 
-print(f"Leave rs.{tip:.2f}")
+print(f"Leave rs.{tip:.2f}")# Tip calculator
